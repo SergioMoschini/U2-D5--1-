@@ -1,0 +1,47 @@
+@keyframes fadeIn {
+  0% {
+    background-color: #ffc017;
+  }
+  100% {
+    background-color: white;
+  }
+}
+@keyframes fadeOut {
+  0% {
+    background-color: white;
+  }
+  100% {
+    background-color: #ffc017;
+  }
+}
+
+@keyframes ChangeGreen {
+  0% {
+    background-color: #191919;
+  }
+  100% {
+    background-color: #1a8917;
+  }
+}
+
+@keyframes ChangeBlack {
+  0% {
+    background-color: #1a8917;
+  }
+  100% {
+    background-color: #191919;
+  }
+}
+
+@keyframes disappear {
+  0% {
+    visibility: hidden;
+  }
+
+  50% {
+    visibility: visible;
+  }
+  100% {
+    visibility: hidden;
+  }
+}
